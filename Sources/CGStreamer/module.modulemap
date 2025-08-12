@@ -1,0 +1,6 @@
+module CGStreamer [system] {
+  header "/opt/homebrew/include/gstreamer-1.0/gst/gst.h"
+  link "gstreamer-1.0"
+  export *
+}
+

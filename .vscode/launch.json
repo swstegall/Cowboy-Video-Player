@@ -1,0 +1,22 @@
+{
+    "configurations": [
+        {
+            "type": "lldb",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CowboyVideoPlayer}",
+            "name": "Debug CowboyVideoPlayer",
+            "program": "${workspaceFolder:CowboyVideoPlayer}/.build/debug/CowboyVideoPlayer",
+            "preLaunchTask": "swift: Build Debug CowboyVideoPlayer"
+        },
+        {
+            "type": "lldb",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:CowboyVideoPlayer}",
+            "name": "Release CowboyVideoPlayer",
+            "program": "${workspaceFolder:CowboyVideoPlayer}/.build/release/CowboyVideoPlayer",
+            "preLaunchTask": "swift: Build Release CowboyVideoPlayer"
+        }
+    ]
+}
